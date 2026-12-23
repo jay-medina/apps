@@ -5,6 +5,7 @@ Names of buttons and screens must match the app's own text, in its Localizable.x
 """
 from datetime import date
 from pathlib import Path
+from shutil import copy
 
 EMAIL = "jay.medina.apps@gmail.com"
 UPDATED = date(2026, 12, 23)
@@ -220,6 +221,10 @@ TEXT = {
 }
 
 
+HERE = Path(__file__).parent
+SITE = HERE / "site"  # the gh-pages branch, checked out by publish.sh
+
+
 def folder(language, page):
     return f"{page}/" if language == "en" else f"{language}/{page}/"
 
@@ -271,6 +276,7 @@ for language, text in TEXT.items():
     for page in ("support", "privacy"):
         # Every language has to say the same things.
         assert len(text[f"{page}_sections"]) == len(TEXT["en"][f"{page}_sections"]), (language, page)
-        file = Path(__file__).parent / "cate" / folder(language, page) / "index.html"
+        file = SITE / "cate" / folder(language, page) / "index.html"
         file.parent.mkdir(parents=True, exist_ok=True)
         file.write_text(render(language, page), encoding="utf8")
+copy(HERE / "style.css", SITE / "style.css")
