@@ -1,0 +1,19 @@
+:root { color-scheme: light dark; --paper: #fcf5e0; --card: #fffcf2; --ink: #2b2e1f; --leaf: #4d7833; }
+@media (prefers-color-scheme: dark) { :root { --paper: #1f2921; --card: #2b382e; --ink: #f2f0db; --leaf: #9ec761; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 ui-rounded, system-ui, sans-serif; overflow-wrap: anywhere; }
+header, main, footer { max-width: 42rem; margin: 0 auto; padding: 1rem 1.25rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+nav a { display: inline-block; padding: .5rem 0; }
+[aria-current] { font-weight: 700; text-decoration: none; }
+h1 { font-size: 2rem; line-height: 1.2; margin: .5rem 0 1rem; }
+h2 { font-size: 1.25rem; line-height: 1.3; color: var(--leaf); margin: 0 0 .5rem; }
+section { background: var(--card); border: 2px solid var(--ink); border-radius: 1rem; padding: 1.25rem; margin: 1.25rem 0; }
+section > :last-child { margin-bottom: 0; }
+p, ul { margin: 0 0 .75rem; }
+ul { padding-inline-start: 1.25rem; }
+a { color: var(--leaf); }
+a:focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; }
+/* German words can be wider than a phone at large text sizes. A hyphen in an email address would look like part of it. */
+:lang(de) { -webkit-hyphens: auto; hyphens: auto; }
+a[href^="mailto"] { -webkit-hyphens: none; hyphens: none; }
