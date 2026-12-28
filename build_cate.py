@@ -8,7 +8,7 @@ from pathlib import Path
 from shutil import copy
 
 EMAIL = "jay.medina.apps@gmail.com"
-UPDATED = date(2026, 12, 25)
+UPDATED = date(2026, 12, 28)
 MAIL = f'<a href="mailto:{EMAIL}?subject=Cate">{EMAIL}</a>'
 GITHUB = "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement"
 GOOGLE = "https://policies.google.com/technologies/partner-sites?hl="  # plus the language
@@ -18,18 +18,17 @@ REFUNDS = "https://reportaproblem.apple.com"
 TEXT = {
     "en": {
         "language": "English", "support": "Support", "privacy": "Privacy policy", "nav": "Pages", "languages": "Languages",
-        "updated": "Last updated: December 25, 2026",
+        "updated": "Last updated: December 28, 2026",
         "privacy_intro": "Cate is a fasting timer for iPhone, made by Jose Medina. Your fasts stay on your phone, and there's no account. The app is free because it shows a few small ads from Google, which receives some data to show them. Your fasts are never part of that, and one payment removes the ads.",
         "privacy_sections": [
             ("What the app stores", ["All of this is kept on your phone:", [
                 "Your fasts: when each one started and ended, its goal and its plan.",
-                "Your settings: your plan, reminders, schedule and appearance.",
-                "Notes about crashes and other problems. Your fasts aren't in them."]]),
+                "Your settings: your plan, reminders, schedule and appearance."]]),
             ("When something leaves your phone", ["Only in these cases:", [
-                "<strong>Backups.</strong> If you back up your phone to iCloud or a computer, your fasts and settings are part of the backup. The problem notes aren't.",
+                "<strong>Backups.</strong> If you back up your phone to iCloud or a computer, your fasts and settings are part of the backup.",
                 "<strong>Ads.</strong> The app contacts Google to show ads. The next section says what Google receives.",
                 "<strong>Purchases.</strong> If you pay to remove ads, Apple handles the payment. I see sales figures, but not your name or card.",
-                "<strong>Files you share.</strong> You can export your history or share problem reports. They go only where you send them.",
+                "<strong>Files you share.</strong> You can export your history. The file goes only where you send it.",
                 "<strong>Apple's crash reports.</strong> If you've chosen in iOS Settings to share analytics with app developers, Apple may send me crash reports and usage figures. They don't include your fasts or tell me who you are.",
                 "<strong>Emails to me.</strong> If you write, I get your address and whatever you send. I use it only to help you."]]),
             ("Ads", ["Small ads from Google AdMob appear under your history and stats. Google and the ad companies it works with may receive:", [
@@ -45,7 +44,7 @@ TEXT = {
             ("How to delete your data", [[
                 "One fast: open History and swipe it to the left.",
                 "All your fasts: go to Settings &gt; Your data &gt; Delete all fasts.",
-                "Everything, including settings and problem notes: delete the app.",
+                "Everything, including settings: delete the app.",
                 "Backups: older ones can still contain your data. You manage them in iOS Settings or on your computer.",
                 "Data Google received for ads: Google keeps it, not me, and its page linked above explains your choices.",
                 "Emails: ask me and I'll delete them."]]),
@@ -61,24 +60,23 @@ TEXT = {
             ("Why are there ads?", ["They keep Cate free. They only appear under your history and stats, never next to the timer. To remove them for good, go to Settings &gt; Ads and pay once."]),
             ("I paid, but I still see ads", [f'Go to Settings &gt; Ads &gt; Restore purchases, signed in to the App Store with the Apple Account you paid with. This also works on a new iPhone. It\'s free. Apple handles refunds, at <a href="{REFUNDS}">reportaproblem.apple.com</a>.']),
             ("How do I delete my data?", ["Go to Settings &gt; Your data &gt; Delete all fasts. This can't be undone. To remove everything, delete the app."]),
-            ("The app crashed", [f"Go to Settings &gt; Problem reports &gt; Share problem reports and email the file to {MAIL}. Your fasts aren't in it."]),
+            ("The app crashed", [f"If you share analytics with app developers in iOS Settings, Apple sends me a crash report on its own. If it keeps happening, write to {MAIL} and tell me what you were doing when it crashed."]),
             ("Is fasting right for me?", ["Cate is a timer and doesn't give medical advice. Talk to a doctor before you fast if you're pregnant or breastfeeding, are under 18, have diabetes or another condition, take medication, or have had an eating disorder."]),
         ],
     },
     "de": {
         "language": "Deutsch", "support": "Hilfe", "privacy": "Datenschutzerklärung", "nav": "Seiten", "languages": "Sprachen",
-        "updated": "Zuletzt aktualisiert: 25. Dezember 2026",
+        "updated": "Zuletzt aktualisiert: 28. Dezember 2026",
         "privacy_intro": "Cate ist ein Fasten-Timer für das iPhone, entwickelt von Jose Medina. Deine Fastendaten bleiben auf deinem iPhone, und du brauchst kein Konto. Die App ist kostenlos, weil sie ein paar kleine Anzeigen von Google zeigt. Dafür erhält Google einige Daten, aber nie deine Fastendaten. Mit einer einmaligen Zahlung verschwindet die Werbung.",
         "privacy_sections": [
             ("Was die App speichert", ["All das liegt auf deinem iPhone:", [
                 "Deine Fastenzeiten: Beginn, Ende, Ziel und Plan.",
-                "Deine Einstellungen: Plan, Erinnerungen, Zeitplan und Erscheinungsbild.",
-                "Notizen zu Abstürzen und anderen Problemen. Deine Fastendaten stehen nicht darin."]]),
+                "Deine Einstellungen: Plan, Erinnerungen, Zeitplan und Erscheinungsbild."]]),
             ("Wann etwas dein iPhone verlässt", ["Nur in diesen Fällen:", [
-                "<strong>Backups.</strong> Wenn du dein iPhone in iCloud oder auf einem Computer sicherst, gehören deine Fastendaten und Einstellungen zum Backup. Die Problemnotizen nicht.",
+                "<strong>Backups.</strong> Wenn du dein iPhone in iCloud oder auf einem Computer sicherst, gehören deine Fastendaten und Einstellungen zum Backup.",
                 "<strong>Werbung.</strong> Um Anzeigen zu zeigen, nimmt die App Kontakt zu Google auf. Was Google erhält, steht im nächsten Abschnitt.",
                 "<strong>Käufe.</strong> Wenn du dafür zahlst, die Werbung zu entfernen, wickelt Apple die Zahlung ab. Ich sehe Verkaufszahlen, aber weder deinen Namen noch deine Karte.",
-                "<strong>Dateien, die du teilst.</strong> Du kannst deinen Verlauf exportieren oder Problemberichte teilen. Sie gehen nur dorthin, wohin du sie schickst.",
+                "<strong>Dateien, die du teilst.</strong> Du kannst deinen Verlauf exportieren. Die Datei geht nur dorthin, wohin du sie schickst.",
                 "<strong>Absturzberichte von Apple.</strong> Wenn du in den iOS-Einstellungen erlaubt hast, Analysedaten mit App-Entwicklern zu teilen, kann Apple mir Absturzberichte und Nutzungszahlen schicken. Sie enthalten keine Fastendaten und verraten mir nicht, wer du bist.",
                 "<strong>E-Mails an mich.</strong> Wenn du schreibst, bekomme ich deine Adresse und das, was du schickst. Ich nutze es nur, um dir zu helfen."]]),
             ("Werbung", ["Unter Verlauf und Statistik erscheinen kleine Anzeigen von Google AdMob. Google und die Werbefirmen, mit denen Google zusammenarbeitet, können Folgendes erhalten:", [
@@ -94,7 +92,7 @@ TEXT = {
             ("So löschst du deine Daten", [[
                 "Einen Eintrag: Öffne den Verlauf und wische ihn nach links.",
                 "Alle Einträge: Einstellungen &gt; Deine Daten &gt; Alle Einträge löschen.",
-                "Alles, auch Einstellungen und Problemnotizen: Lösche die App.",
+                "Alles, auch die Einstellungen: Lösche die App.",
                 "Backups: Ältere können deine Daten noch enthalten. Du verwaltest sie in den iOS-Einstellungen oder auf deinem Computer.",
                 "Daten, die Google für Werbung erhalten hat: Sie liegen bei Google, nicht bei mir. Welche Möglichkeiten du hast, steht auf der oben verlinkten Seite von Google.",
                 "E-Mails: Sag mir Bescheid, dann lösche ich sie."]]),
@@ -110,24 +108,23 @@ TEXT = {
             ("Warum gibt es Werbung?", ["Sie macht Cate kostenlos. Sie erscheint nur unter Verlauf und Statistik, nie neben dem Timer. Unter Einstellungen &gt; Werbung kannst du sie mit einer einmaligen Zahlung für immer entfernen."]),
             ("Ich habe bezahlt, sehe aber noch Werbung", [f'Tippe auf Einstellungen &gt; Werbung &gt; Käufe wiederherstellen. Im App Store musst du mit dem Apple Account angemeldet sein, mit dem du bezahlt hast. Das klappt auch auf einem neuen iPhone und kostet nichts. Erstattungen übernimmt Apple unter <a href="{REFUNDS}">reportaproblem.apple.com</a>.']),
             ("Wie lösche ich meine Daten?", ["Einstellungen &gt; Deine Daten &gt; Alle Einträge löschen. Das lässt sich nicht rückgängig machen. Um alles zu entfernen, lösche die App."]),
-            ("Die App ist abgestürzt", [f"Tippe auf Einstellungen &gt; Probleme &gt; Berichte teilen und schick die Datei an {MAIL}. Deine Fastendaten stehen nicht darin."]),
+            ("Die App ist abgestürzt", [f"Wenn du in den iOS-Einstellungen Analysedaten mit App-Entwicklern teilst, schickt mir Apple von selbst einen Absturzbericht. Passiert es öfter, schreib an {MAIL}, was du gerade gemacht hast, als die App abgestürzt ist."]),
             ("Ist Fasten das Richtige für mich?", ["Cate ist ein Timer und gibt keinen medizinischen Rat. Hol dir vor dem Fasten ärztlichen Rat, wenn du schwanger bist oder stillst, unter 18 bist, Diabetes oder eine andere Erkrankung hast, Medikamente nimmst oder eine Essstörung hattest."]),
         ],
     },
     "es": {
         "language": "Español", "support": "Ayuda", "privacy": "Política de privacidad", "nav": "Páginas", "languages": "Idiomas",
-        "updated": "Última actualización: 25 de diciembre de 2026",
+        "updated": "Última actualización: 28 de diciembre de 2026",
         "privacy_intro": "Cate es un temporizador de ayuno para iPhone, creado por Jose Medina. Tus ayunos se quedan en tu teléfono y no hace falta crear una cuenta. La app es gratis porque muestra unos pocos anuncios pequeños de Google, que recibe algunos datos para mostrarlos. Tus ayunos nunca forman parte de esos datos, y con un solo pago se quitan los anuncios.",
         "privacy_sections": [
             ("Qué guarda la app", ["Todo esto se guarda en tu teléfono:", [
                 "Tus ayunos: cuándo empezó y terminó cada uno, su meta y su plan.",
-                "Tus ajustes: plan, recordatorios, horario y apariencia.",
-                "Notas sobre cierres inesperados y otros problemas. No incluyen tus ayunos."]]),
+                "Tus ajustes: plan, recordatorios, horario y apariencia."]]),
             ("Cuándo sale algo de tu teléfono", ["Solo en estos casos:", [
-                "<strong>Copias de seguridad.</strong> Si haces una copia de tu teléfono en iCloud o en una computadora u ordenador, tus ayunos y ajustes forman parte de ella. Las notas de problemas no.",
+                "<strong>Copias de seguridad.</strong> Si haces una copia de tu teléfono en iCloud o en una computadora u ordenador, tus ayunos y ajustes forman parte de ella.",
                 "<strong>Anuncios.</strong> La app se conecta con Google para mostrar anuncios. En la siguiente sección se explica qué recibe Google.",
                 "<strong>Compras.</strong> Si pagas para quitar los anuncios, Apple gestiona el pago. Yo veo cifras de ventas, pero no tu nombre ni tu tarjeta.",
-                "<strong>Archivos que compartes.</strong> Puedes exportar tu historial o compartir informes de problemas. Solo llegan a donde tú los envíes.",
+                "<strong>Archivos que compartes.</strong> Puedes exportar tu historial. El archivo solo llega a donde tú lo envíes.",
                 "<strong>Informes de fallos de Apple.</strong> Si en Ajustes de iOS elegiste compartir datos de análisis con desarrolladores de apps, Apple puede enviarme informes de fallos y cifras de uso. No incluyen tus ayunos ni me dicen quién eres.",
                 "<strong>Correos que me envías.</strong> Si me escribes, recibo tu dirección y lo que mandes. Solo lo uso para ayudarte."]]),
             ("Anuncios", ["Bajo tu historial y tus estadísticas aparecen anuncios pequeños de Google AdMob. Google y las empresas de publicidad con las que trabaja pueden recibir:", [
@@ -143,7 +140,7 @@ TEXT = {
             ("Cómo eliminar tus datos", [[
                 "Un ayuno: abre Historial y deslízalo hacia la izquierda.",
                 "Todos tus ayunos: ve a Ajustes &gt; Tus datos &gt; Eliminar todos los ayunos.",
-                "Todo, incluidos los ajustes y las notas de problemas: elimina la app.",
+                "Todo, incluidos los ajustes: elimina la app.",
                 "Copias de seguridad: las anteriores pueden conservar tus datos. Se gestionan en Ajustes de iOS o en tu computadora u ordenador.",
                 "Datos que recibió Google para los anuncios: los guarda Google, no yo. En su página, enlazada más arriba, se explican tus opciones.",
                 "Correos: pídemelo y los elimino."]]),
@@ -159,24 +156,23 @@ TEXT = {
             ("¿Por qué hay anuncios?", ["Gracias a ellos, Cate es gratis. Solo aparecen bajo tu historial y tus estadísticas, nunca junto al temporizador. Para quitarlos para siempre, ve a Ajustes &gt; Anuncios y paga una sola vez."]),
             ("Pagué, pero sigo viendo anuncios", [f'Ve a Ajustes &gt; Anuncios &gt; Restaurar compras, con la sesión iniciada en el App Store con la cuenta de Apple con la que pagaste. También funciona en un iPhone nuevo y no cuesta nada. De los reembolsos se encarga Apple, en <a href="{REFUNDS}">reportaproblem.apple.com</a>.']),
             ("¿Cómo elimino mis datos?", ["Ve a Ajustes &gt; Tus datos &gt; Eliminar todos los ayunos. No se puede deshacer. Para quitarlo todo, elimina la app."]),
-            ("La app se cerró de golpe", [f"Ve a Ajustes &gt; Informes de problemas &gt; Compartir informes de problemas y envía el archivo a {MAIL}. No incluye tus ayunos."]),
+            ("La app se cerró de golpe", [f"Si en Ajustes de iOS compartes datos de análisis con desarrolladores de apps, Apple me envía un informe de fallos automáticamente. Si vuelve a pasar, escríbeme a {MAIL} y cuéntame qué estabas haciendo cuando se cerró."]),
             ("¿El ayuno es para mí?", ["Cate es un temporizador y no da consejos médicos. Consulta con un profesional de la salud antes de ayunar en caso de embarazo o lactancia, si tienes menos de 18 años, si tienes diabetes u otra enfermedad, si tomas medicamentos o si has tenido un trastorno alimentario."]),
         ],
     },
     "fr": {
         "language": "Français", "support": "Aide", "privacy": "Politique de confidentialité", "nav": "Pages", "languages": "Langues",
-        "updated": "Dernière mise à jour : 25 décembre 2026",
+        "updated": "Dernière mise à jour : 28 décembre 2026",
         "privacy_intro": "Cate est un minuteur de jeûne pour iPhone, créé par Jose Medina. Tes jeûnes restent sur ton téléphone, et il n'y a pas de compte à créer. L'app est gratuite parce qu'elle affiche quelques petites pubs de Google, qui reçoit certaines données pour les afficher. Tes jeûnes n'en font jamais partie, et un seul paiement supprime les pubs.",
         "privacy_sections": [
             ("Ce que l'app enregistre", ["Tout ceci est conservé sur ton téléphone :", [
                 "Tes jeûnes : le début, la fin, l'objectif et le plan de chacun.",
-                "Tes réglages : plan, rappels, horaires et apparence.",
-                "Des notes sur les plantages et autres problèmes. Tes jeûnes n'y figurent pas."]]),
+                "Tes réglages : plan, rappels, horaires et apparence."]]),
             ("Quand quelque chose quitte ton téléphone", ["Uniquement dans ces cas :", [
-                "<strong>Sauvegardes.</strong> Si tu sauvegardes ton téléphone sur iCloud ou sur un ordinateur, tes jeûnes et tes réglages en font partie. Les notes sur les problèmes, non.",
+                "<strong>Sauvegardes.</strong> Si tu sauvegardes ton téléphone sur iCloud ou sur un ordinateur, tes jeûnes et tes réglages en font partie.",
                 "<strong>Pubs.</strong> L'app contacte Google pour afficher des pubs. La section suivante explique ce que Google reçoit.",
                 "<strong>Achats.</strong> Si tu paies pour supprimer les pubs, Apple s'occupe du paiement. Je vois des chiffres de vente, mais ni ton nom ni ta carte.",
-                "<strong>Fichiers que tu partages.</strong> Tu peux exporter ton historique ou partager des rapports de problèmes. Ils ne vont que là où tu les envoies.",
+                "<strong>Fichiers que tu partages.</strong> Tu peux exporter ton historique. Le fichier ne va que là où tu l'envoies.",
                 "<strong>Rapports de plantage d'Apple.</strong> Si tu as choisi, dans les réglages d'iOS, de partager les données d'analyse avec les développeurs d'apps, Apple peut m'envoyer des rapports de plantage et des chiffres d'utilisation. Ils ne contiennent pas tes jeûnes et ne me disent pas qui tu es.",
                 "<strong>E-mails que tu m'envoies.</strong> Si tu m'écris, je reçois ton adresse et ce que tu envoies. Je m'en sers uniquement pour t'aider."]]),
             ("Pubs", ["De petites pubs de Google AdMob s'affichent sous ton historique et tes stats. Google et les sociétés publicitaires avec lesquelles il travaille peuvent recevoir :", [
@@ -192,7 +188,7 @@ TEXT = {
             ("Comment supprimer tes données", [[
                 "Un jeûne : ouvre l'historique et balaie-le vers la gauche.",
                 "Tous tes jeûnes : va dans Réglages &gt; Tes données &gt; Supprimer tous les jeûnes.",
-                "Tout, y compris les réglages et les notes sur les problèmes : supprime l'app.",
+                "Tout, y compris les réglages : supprime l'app.",
                 "Sauvegardes : les plus anciennes peuvent encore contenir tes données. Tu les gères dans les réglages d'iOS ou sur ton ordinateur.",
                 "Données reçues par Google pour les pubs : c'est Google qui les conserve, pas moi. Sa page, en lien plus haut, explique tes options.",
                 "E-mails : demande-moi et je les supprimerai."]]),
@@ -208,24 +204,23 @@ TEXT = {
             ("Pourquoi y a-t-il des pubs ?", ["Elles permettent à Cate de rester gratuite. Elles s'affichent uniquement sous ton historique et tes stats, jamais à côté du minuteur. Pour les supprimer pour de bon, va dans Réglages &gt; Pubs et paie une seule fois."]),
             ("J'ai payé, mais je vois encore des pubs", [f'Va dans Réglages &gt; Pubs &gt; Restaurer les achats, en étant connecté à l\'App Store avec le compte Apple utilisé pour payer. Ça marche aussi sur un nouvel iPhone, et c\'est gratuit. Apple s\'occupe des remboursements, sur <a href="{REFUNDS}">reportaproblem.apple.com</a>.']),
             ("Comment supprimer mes données ?", ["Va dans Réglages &gt; Tes données &gt; Supprimer tous les jeûnes. C'est irréversible. Pour tout effacer, supprime l'app."]),
-            ("L'app a planté", [f"Va dans Réglages &gt; Rapports de problèmes &gt; Partager les rapports de problèmes et envoie le fichier à {MAIL}. Tes jeûnes n'y figurent pas."]),
+            ("L'app a planté", [f"Si tu partages les données d'analyse avec les développeurs d'apps dans les réglages d'iOS, Apple m'envoie automatiquement un rapport de plantage. Si ça se reproduit, écris-moi à {MAIL} en me disant ce que tu faisais quand l'app a planté."]),
             ("Le jeûne est-il fait pour moi ?", ["Cate est un minuteur et ne donne pas de conseils médicaux. Demande un avis médical avant de jeûner en cas de grossesse ou d'allaitement, si tu as moins de 18 ans, si tu as du diabète ou une autre maladie, si tu prends des médicaments ou si tu as eu un trouble alimentaire."]),
         ],
     },
     "ja": {
         "language": "日本語", "support": "サポート", "privacy": "プライバシーポリシー", "nav": "ページ", "languages": "言語",
-        "updated": "最終更新日：2026年12月25日",
+        "updated": "最終更新日：2026年12月28日",
         "privacy_intro": "CateはJose Medinaが開発した、iPhone用の断食タイマーです。断食の記録はiPhoneの中に保存され、アカウント登録は不要です。Googleの小さな広告を表示することで、無料で提供しています。広告を表示するために一部のデータがGoogleに送られますが、断食の記録が送られることはありません。一度の支払いで広告を消すこともできます。",
         "privacy_sections": [
             ("アプリが保存するもの", ["次の情報は、すべてiPhoneに保存されます。", [
                 "断食の記録：開始と終了の時刻、目標、プラン。",
-                "設定：プラン、リマインダー、スケジュール、外観。",
-                "クラッシュなどの問題の記録。断食の記録は含まれません。"]]),
+                "設定：プラン、リマインダー、スケジュール、外観。"]]),
             ("データがiPhoneの外に出る場合", ["次の場合だけです。", [
-                "<strong>バックアップ：</strong>iPhoneをiCloudやコンピュータにバックアップすると、断食の記録と設定も含まれます。問題の記録は含まれません。",
+                "<strong>バックアップ：</strong>iPhoneをiCloudやコンピュータにバックアップすると、断食の記録と設定も含まれます。",
                 "<strong>広告：</strong>広告を表示するために、アプリがGoogleと通信します。Googleが受け取る情報は、次の項目で説明します。",
                 "<strong>購入：</strong>広告を消すための支払いは、Appleが処理します。開発者に届くのは売上の数値だけで、名前やカード情報は届きません。",
-                "<strong>自分で共有するファイル：</strong>履歴を書き出したり、問題の記録を共有したりできます。自分で選んだ相手にだけ送られます。",
+                "<strong>自分で共有するファイル：</strong>履歴を書き出せます。ファイルは自分で選んだ相手にだけ送られます。",
                 "<strong>Appleのクラッシュレポート：</strong>iOSの「設定」で解析データをアプリのデベロッパと共有するようにしている場合、Appleからクラッシュレポートや利用状況の数値が開発者に届くことがあります。断食の記録や、個人を特定できる情報は含まれません。",
                 "<strong>開発者へのメール：</strong>メールを送ると、メールアドレスと送った内容が開発者に届きます。お問い合わせへの対応だけに使います。"]]),
             ("広告", ["履歴と統計の下に、Google AdMobの小さな広告が表示されます。Googleと、Googleが提携する広告会社は、次の情報を受け取ることがあります。", [
@@ -241,7 +236,7 @@ TEXT = {
             ("データを削除する方法", [[
                 "1件だけ：「履歴」を開き、記録を左にスワイプします。",
                 "すべての断食：「設定」&gt;「データ」&gt;「すべての断食を削除」を選びます。",
-                "設定や問題の記録も含めたすべて：アプリを削除します。",
+                "設定も含めたすべて：アプリを削除します。",
                 "バックアップ：以前のバックアップにはデータが残っていることがあります。iOSの「設定」またはコンピュータで管理できます。",
                 "広告のためにGoogleが受け取ったデータ：開発者ではなくGoogleが保管しています。選べる設定については、上のリンク先にあるGoogleの説明をご覧ください。",
                 "メール：ご連絡いただければ削除します。"]]),
@@ -257,24 +252,23 @@ TEXT = {
             ("広告が表示されるのはなぜ？", ["広告のおかげで、Cateを無料で提供できています。表示されるのは履歴と統計の下だけで、タイマーの画面には出ません。「設定」&gt;「広告」で一度支払うと、広告はずっと表示されなくなります。"]),
             ("支払ったのに広告が表示される", [f'支払いに使ったApple AccountでApp Storeにサインインし、「設定」&gt;「広告」&gt;「購入を復元」を選んでください。新しいiPhoneでも同じ方法で復元でき、料金はかかりません。返金はAppleが<a href="{REFUNDS}">reportaproblem.apple.com</a>で受け付けています。']),
             ("データを削除したい", ["「設定」&gt;「データ」&gt;「すべての断食を削除」を選びます。この操作は取り消せません。すべてを消すには、アプリを削除してください。"]),
-            ("アプリが落ちた", [f"「設定」&gt;「問題の記録」&gt;「問題の記録を共有」を選び、ファイルを{MAIL}までメールで送ってください。断食の記録は含まれません。"]),
+            ("アプリが落ちた", [f"iOSの「設定」で解析データをアプリのデベロッパと共有している場合は、Appleからクラッシュレポートが自動で開発者に届きます。何度も落ちる場合は、そのとき何をしていたかを{MAIL}までメールで知らせてください。"]),
             ("断食をしても大丈夫？", ["Cateはタイマーであり、医学的なアドバイスは行いません。妊娠中または授乳中の方、18歳未満の方、糖尿病などの持病がある方、薬を服用している方、摂食障害の経験がある方は、断食の前に医師に相談してください。"]),
         ],
     },
     "pt-BR": {
         "language": "Português (Brasil)", "support": "Ajuda", "privacy": "Política de privacidade", "nav": "Páginas", "languages": "Idiomas",
-        "updated": "Última atualização: 25 de dezembro de 2026",
+        "updated": "Última atualização: 28 de dezembro de 2026",
         "privacy_intro": "O Cate é um timer de jejum para iPhone, criado por Jose Medina. Seus jejuns ficam no seu telefone, e não precisa criar conta. O app é gratuito porque mostra alguns anúncios pequenos do Google, que recebe certos dados para exibi-los. Seus jejuns nunca fazem parte desses dados, e um único pagamento remove os anúncios.",
         "privacy_sections": [
             ("O que o app guarda", ["Tudo isto fica no seu telefone:", [
                 "Seus jejuns: quando cada um começou e terminou, a meta e o plano.",
-                "Seus ajustes: plano, lembretes, programação e aparência.",
-                "Anotações sobre falhas e outros problemas. Elas não incluem seus jejuns."]]),
+                "Seus ajustes: plano, lembretes, programação e aparência."]]),
             ("Quando algo sai do seu telefone", ["Só nestes casos:", [
-                "<strong>Backups.</strong> Se você faz backup do telefone no iCloud ou em um computador, seus jejuns e ajustes fazem parte dele. As anotações de problemas não.",
+                "<strong>Backups.</strong> Se você faz backup do telefone no iCloud ou em um computador, seus jejuns e ajustes fazem parte dele.",
                 "<strong>Anúncios.</strong> O app se conecta ao Google para mostrar anúncios. A próxima seção explica o que o Google recebe.",
                 "<strong>Compras.</strong> Se você pagar para remover os anúncios, a Apple cuida do pagamento. Eu vejo números de vendas, mas não seu nome nem seu cartão.",
-                "<strong>Arquivos que você compartilha.</strong> Você pode exportar seu histórico ou compartilhar relatórios de problemas. Eles só vão para onde você enviar.",
+                "<strong>Arquivos que você compartilha.</strong> Você pode exportar seu histórico. O arquivo só vai para onde você enviar.",
                 "<strong>Relatórios de falhas da Apple.</strong> Se você escolheu, nos Ajustes do iOS, compartilhar dados de análise com desenvolvedores de apps, a Apple pode me enviar relatórios de falhas e números de uso. Eles não incluem seus jejuns nem me dizem quem você é.",
                 "<strong>E-mails para mim.</strong> Se você escrever, recebo seu endereço e o que você enviar. Uso isso só para ajudar você."]]),
             ("Anúncios", ["Anúncios pequenos do Google AdMob aparecem abaixo do histórico e das estatísticas. O Google e as empresas de publicidade que trabalham com ele podem receber:", [
@@ -290,7 +284,7 @@ TEXT = {
             ("Como apagar seus dados", [[
                 "Um jejum: abra o Histórico e deslize o jejum para a esquerda.",
                 "Todos os jejuns: vá em Ajustes &gt; Seus dados &gt; Apagar todos os jejuns.",
-                "Tudo, incluindo ajustes e anotações de problemas: apague o app.",
+                "Tudo, incluindo os ajustes: apague o app.",
                 "Backups: os mais antigos ainda podem conter seus dados. Você os gerencia nos Ajustes do iOS ou no computador.",
                 "Dados que o Google recebeu para os anúncios: quem guarda é o Google, não eu. A página dele, no link acima, explica suas opções.",
                 "E-mails: é só pedir que eu apago."]]),
@@ -306,7 +300,7 @@ TEXT = {
             ("Por que há anúncios?", ["Eles mantêm o Cate gratuito. Só aparecem abaixo do histórico e das estatísticas, nunca ao lado do timer. Para remover de vez, vá em Ajustes &gt; Anúncios e pague uma vez só."]),
             ("Paguei, mas ainda vejo anúncios", [f'Vá em Ajustes &gt; Anúncios &gt; Restaurar compras, usando na App Store a Conta Apple com que você pagou. Isso também funciona em um iPhone novo e não custa nada. A Apple cuida dos reembolsos, em <a href="{REFUNDS}">reportaproblem.apple.com</a>.']),
             ("Como apago meus dados?", ["Vá em Ajustes &gt; Seus dados &gt; Apagar todos os jejuns. Não dá para desfazer. Para remover tudo, apague o app."]),
-            ("O app fechou do nada", [f"Vá em Ajustes &gt; Relatórios de problemas &gt; Compartilhar relatórios de problemas e envie o arquivo para {MAIL}. Ele não inclui seus jejuns."]),
+            ("O app fechou do nada", [f"Se você compartilha dados de análise com desenvolvedores de apps nos Ajustes do iOS, a Apple me envia um relatório de falha automaticamente. Se acontecer de novo, escreva para {MAIL} e conte o que você estava fazendo quando o app fechou."]),
             ("O jejum é para mim?", ["O Cate é um timer e não dá orientação médica. Procure orientação médica antes de jejuar em caso de gravidez ou amamentação, se você tem menos de 18 anos, tem diabetes ou outra condição de saúde, toma medicamentos ou já teve um transtorno alimentar."]),
         ],
     },
